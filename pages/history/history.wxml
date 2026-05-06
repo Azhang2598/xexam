@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">历史成绩</view>
+    <view class="subtle">只展示本人参加过的模考记录，未审核成绩不进入排名。</view>
+  </view>
+
+  <view class="record-card" wx:for="{{records}}" wx:key="id">
+    <view style="display:flex; justify-content:space-between; gap:16rpx;">
+      <view>
+        <view style="font-weight:800;">{{item.title}}</view>
+        <view class="subtle" style="margin-top:8rpx;">{{item.date}}</view>
+      </view>
+      <view class="badge {{item.badgeClass}}">{{item.status}}</view>
+    </view>
+    <view class="score-row">
+      <view><text>总分</text><strong>{{item.total}}</strong></view>
+      <view><text>排名</text><strong>{{item.rank}}</strong></view>
+      <view><text>平均</text><strong>{{item.average}}</strong></view>
+    </view>
+    <view class="subtle">选择 {{item.choice}} · 填空 {{item.blank}} · 判断 {{item.judge}} · 分析 {{item.analysis}}</view>
+  </view>
+</view>

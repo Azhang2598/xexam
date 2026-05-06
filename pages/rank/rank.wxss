@@ -1,0 +1,104 @@
+@import "../../app.wxss";
+
+.rank-tabs {
+  white-space: nowrap;
+  margin-bottom: 20rpx;
+}
+
+.rank-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64rpx;
+  padding: 0 28rpx;
+  margin-right: 14rpx;
+  border-radius: 999rpx;
+  background: #fff;
+  color: #6a7a8b;
+  border: 1rpx solid #dce8f1;
+  font-weight: 700;
+}
+
+.rank-tab.active {
+  color: #1477d4;
+  background: #e7f4ff;
+  border-color: #9dccf4;
+}
+
+.podium-card {
+  padding: 24rpx;
+  border-radius: 12rpx;
+  background: linear-gradient(180deg, #075f95, #eaf7ff);
+  margin-bottom: 20rpx;
+}
+
+.podium-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 12rpx;
+  align-items: end;
+}
+
+.podium-item {
+  color: #fff;
+  text-align: center;
+  font-weight: 800;
+}
+
+.podium-item text {
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.podium-item view {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12rpx 12rpx 4rpx 4rpx;
+  font-size: 40rpx;
+}
+
+.first view { height: 150rpx; background: linear-gradient(180deg, #ffe37d, #f0a900); }
+.second view { height: 112rpx; background: linear-gradient(180deg, #b8dcf3, #6ea8d4); }
+.third view { height: 92rpx; background: linear-gradient(180deg, #f0b27e, #d47846); }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.stat-grid view {
+  padding: 20rpx;
+  border-radius: 12rpx;
+  background: #fff;
+  border: 1rpx solid #dce8f1;
+  text-align: center;
+}
+
+.stat-grid text {
+  display: block;
+  color: #6a7a8b;
+  font-size: 22rpx;
+}
+
+.stat-grid strong {
+  display: block;
+  color: #15a98a;
+  font-size: 38rpx;
+}
+
+.rank-list {
+  background: #fff;
+  border-radius: 12rpx;
+  border: 1rpx solid #dce8f1;
+  overflow: hidden;
+}
+
+.rank-row {
+  display: grid;
+  grid-template-columns: 80rpx 1fr 120rpx;
+  padding: 24rpx;
+  border-bottom: 1rpx solid #edf3f8;
+}

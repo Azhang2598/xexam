@@ -1,0 +1,36 @@
+@import "../../app.wxss";
+
+.record-card {
+  margin-bottom: 20rpx;
+  padding: 24rpx;
+  border-radius: 12rpx;
+  background: #fff;
+  border: 1rpx solid #dce8f1;
+}
+
+.score-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin: 20rpx 0;
+}
+
+.score-row view {
+  padding: 18rpx;
+  border-radius: 12rpx;
+  background: #f5faff;
+  text-align: center;
+}
+
+.score-row text {
+  display: block;
+  color: #6a7a8b;
+  font-size: 22rpx;
+}
+
+.score-row strong {
+  display: block;
+  margin-top: 6rpx;
+  color: #1477d4;
+  font-size: 34rpx;
+}

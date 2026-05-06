@@ -1,0 +1,32 @@
+@import "../../app.wxss";
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+}
+
+.admin-card {
+  padding: 22rpx;
+  border-radius: 12rpx;
+  background: #fff;
+  border: 1rpx solid #dce8f1;
+  text-align: center;
+}
+
+.admin-card text {
+  color: #6a7a8b;
+  font-size: 24rpx;
+}
+
+.admin-card strong {
+  display: block;
+  margin: 8rpx 0 16rpx;
+  color: #1477d4;
+  font-size: 42rpx;
+}
+
+.op-row {
+  padding: 26rpx 0;
+  border-bottom: 1rpx solid #edf3f8;
+}

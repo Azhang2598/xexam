@@ -1,0 +1,27 @@
+<view class="page">
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">提交答题卡</view>
+    <view class="subtle">按题型填写分数并上传对应答题卡照片，提交后等待管理员审核。</view>
+  </view>
+
+  <view class="upload-grid">
+    <view class="upload-box" wx:for="{{types}}" wx:key="name">
+      <view style="font-weight:800;">{{item.name}}</view>
+      <view class="subtle">{{item.score}} 分</view>
+      <button class="btn" size="mini" data-name="{{item.name}}" bindtap="chooseImage">拍照上传</button>
+    </view>
+  </view>
+
+  <view class="card" style="margin-top:24rpx;">
+    <view class="section-title">成绩填写</view>
+    <view class="field" wx:for="{{types}}" wx:key="name">
+      <text>{{item.name}}（{{item.score}}分）</text>
+      <input type="number" placeholder="填写得分"></input>
+    </view>
+    <view class="field">
+      <text>总分（100分）</text>
+      <input type="number" placeholder="填写总分"></input>
+    </view>
+    <button class="btn" style="margin-top:20rpx;" bindtap="submitPaper">提交答卷</button>
+  </view>
+</view>

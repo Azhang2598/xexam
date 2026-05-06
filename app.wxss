@@ -1,0 +1,72 @@
+page {
+  background: #f5f8fb;
+  color: #172334;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12rpx;
+  border: 1rpx solid #dce8f1;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: 800;
+  color: #0e2238;
+}
+
+.subtle {
+  color: #6a7a8b;
+  font-size: 24rpx;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80rpx;
+  padding: 0 28rpx;
+  border-radius: 10rpx;
+  background: #1477d4;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+}
+
+.btn.disabled {
+  background: #edf2f7;
+  color: #8a98a8;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6rpx 14rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.badge.green { background: #e7fff7; color: #057a66; }
+.badge.yellow { background: #fff5dc; color: #9a6500; }
+.badge.red { background: #fff0ec; color: #b33527; }
+.badge.blue { background: #e7f4ff; color: #075f95; }
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 800;
+  margin: 0 0 20rpx;
+}
+
+.muted {
+  color: #6a7a8b;
+}

@@ -1,0 +1,42 @@
+@import "../../app.wxss";
+
+.paper-card {
+  position: relative;
+  min-height: 720rpx;
+  padding: 48rpx 36rpx;
+  border-radius: 12rpx;
+  background: #fff;
+  border: 1rpx solid #dce8f1;
+  overflow: hidden;
+}
+
+.watermark {
+  position: absolute;
+  left: -120rpx;
+  right: -120rpx;
+  top: 300rpx;
+  transform: rotate(-28deg);
+  color: rgba(7, 95, 149, .09);
+  font-size: 36rpx;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.paper-title {
+  margin-top: 60rpx;
+  text-align: center;
+  font-size: 34rpx;
+  font-weight: 900;
+}
+
+.paper-subtitle {
+  margin: 16rpx 0 56rpx;
+  text-align: center;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.question {
+  margin-bottom: 28rpx;
+  color: #23394f;
+}

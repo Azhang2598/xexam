@@ -1,0 +1,108 @@
+<view class="page">
+  <view class="brand-card">
+    <image class="brand-logo" src="../../assets/logo.jpg" mode="aspectFill"></image>
+    <view>
+      <view class="title" style="font-size:34rpx;">械逅机械考研</view>
+      <view class="subtle">机械考研模考 · 报名审核 · 限时考试</view>
+    </view>
+    <view class="notice-dot" wx:if="{{unreadCount > 0}}">{{unreadCount}}</view>
+  </view>
+
+  <view wx:if="{{userRole === 'guest'}}" class="card" style="margin-bottom:24rpx;">
+    <view class="title" style="font-size:32rpx;">立即注册 / 登录</view>
+    <view class="subtle" style="margin-top:10rpx;">微信授权后将自动提交报名申请，等待管理员审核。</view>
+    <view style="margin-top:18rpx;">
+      <button class="btn" bindtap="handleLogin">微信授权登录</button>
+    </view>
+  </view>
+
+  <view wx:if="{{userRole !== 'guest' && auditStatus === 'pending'}}" class="card" style="margin-bottom:24rpx; background:#fff8df; border-color:#f2d38b;">
+    <view class="title" style="font-size:30rpx;">您的报名待审核，暂无法参与考试</view>
+  </view>
+
+  <view wx:if="{{userRole !== 'guest' && auditStatus === 'rejected'}}" class="card" style="margin-bottom:24rpx; background:#fff0ec; border-color:#ffc1b4;">
+    <view class="title" style="font-size:30rpx;">报名被拒绝，请联系管理员</view>
+    <view class="subtle" style="margin-top:8rpx;">管理员QQ/VX：{{adminContact}}</view>
+  </view>
+
+  <view wx:if="{{auditStatus === 'approved'}}" class="card" style="margin-bottom:24rpx; background:#e7fff7; border-color:#a4ead7;">
+    <view class="title" style="font-size:30rpx;">报名已通过，可参加开放中的模考</view>
+  </view>
+
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">个人中心</view>
+    <view class="subtle">{{profile.name}} · {{profile.major}} · {{profile.school}}</view>
+  </view>
+
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">可参与考试</view>
+    <view wx:if="{{auditStatus !== 'approved'}}" class="card" style="padding:32rpx; background:#fbfdff; border-style:dashed; text-align:center;">
+      <view class="muted">报名通过后才显示考试入口</view>
+    </view>
+
+    <view wx:if="{{auditStatus === 'approved'}}">
+      <view class="card exam-card" wx:for="{{exams}}" wx:key="id" style="margin-bottom:18rpx;">
+        <view style="display:flex; justify-content:space-between; gap:16rpx;">
+          <view>
+            <view style="font-weight:800;">{{item.title}}</view>
+            <view class="muted" style="margin-top:8rpx;">{{item.timeText}}</view>
+          </view>
+          <view class="badge {{item.badgeClass}}">{{item.statusText}}</view>
+        </view>
+        <view style="margin-top:14rpx;">
+          <button class="btn {{item.disabled ? 'disabled' : ''}}" disabled="{{item.disabled}}" data-id="{{item.id}}" bindtap="enterExam">{{item.buttonText}}</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">快捷入口</view>
+    <view style="display:grid; grid-template-columns:repeat(3, 1fr); gap:16rpx;">
+      <view class="card quick-card" bindtap="goHistory">历史成绩</view>
+      <view class="card quick-card" bindtap="goRank">龙虎榜</view>
+      <view class="card quick-card">帮助中心</view>
+    </view>
+  </view>
+
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">龙虎榜</view>
+    <view style="display:grid; grid-template-columns:1fr 1.2fr 1fr; gap:10rpx; align-items:end;">
+      <view class="podium-mini">
+        <view class="badge blue">2</view>
+        <view class="podium-name">李同学</view>
+        <view class="mini-step second">2</view>
+      </view>
+      <view class="podium-mini">
+        <view class="badge yellow">1</view>
+        <view class="podium-name">赵同学</view>
+        <view class="mini-step first">1</view>
+      </view>
+      <view class="podium-mini">
+        <view class="badge bronze">3</view>
+        <view class="podium-name">王同学</view>
+        <view class="mini-step third">3</view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{userRole === 'admin'}}" class="card admin-entry">
+    <view class="section-title">管理后台</view>
+    <view style="display:grid; grid-template-columns:repeat(3,1fr); gap:16rpx;">
+      <view class="admin-mini" bindtap="goAdmin">学生审核<text>12</text></view>
+      <view class="admin-mini" bindtap="goAdmin">考试管理<text>18</text></view>
+      <view class="admin-mini" bindtap="goAdmin">答卷审核<text>46</text></view>
+    </view>
+  </view>
+
+  <view class="card" style="margin-top:24rpx;">
+    <view class="section-title">底部入口</view>
+    <view style="display:flex; gap:18rpx; color:#6a7a8b; font-size:24rpx;">
+      <text bindtap="goAgreement">用户协议</text>
+      <text bindtap="goPrivacy">隐私政策</text>
+      <text wx:if="{{userRole === 'admin'}}" bindtap="goAdmin">管理后台</text>
+    </view>
+  </view>
+
+  <button wx:if="{{showQuickUpload}}" class="float-upload" bindtap="quickUpload">拍照提交</button>
+</view>

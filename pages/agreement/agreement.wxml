@@ -1,0 +1,6 @@
+<view class="page">
+  <view class="card">
+    <view class="section-title">用户协议</view>
+    <view class="subtle">本小程序用于械逅机械考研模考服务。学生需按规则报名，管理员审核通过后方可参加考试。考试期间应独立作答，按时提交答题卡与成绩。</view>
+  </view>
+</view>

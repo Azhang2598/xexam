@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="card" style="margin-bottom:24rpx;">
+    <view class="section-title">我的</view>
+    <view class="subtle">张同学 · 机械专硕</view>
+  </view>
+
+  <view class="card" style="margin-bottom:24rpx;">
+    <view style="display:flex; justify-content:space-between;">
+      <text>报名状态</text>
+      <text class="badge green">已通过</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="menu-row">消息提醒 <text>3</text></view>
+    <view class="menu-row">修改资料</view>
+    <view class="menu-row" bindtap="goAgreement">用户协议</view>
+    <view class="menu-row" bindtap="goPrivacy">隐私政策</view>
+  </view>
+</view>

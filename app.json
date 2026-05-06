@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/history/history",
+    "pages/rank/rank",
+    "pages/mine/mine",
+    "pages/admin/admin",
+    "pages/exam/exam",
+    "pages/submit/submit",
+    "pages/agreement/agreement",
+    "pages/privacy/privacy"
+  ],
+  "window": {
+    "navigationBarTitleText": "械逅机械考研",
+    "navigationBarBackgroundColor": "#075f95",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f8fb"
+  },
+  "sitemapLocation": "sitemap.json",
+  "tabBar": {
+    "color": "#708399",
+    "selectedColor": "#1477d4",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/history/history", "text": "历史成绩" },
+      { "pagePath": "pages/rank/rank", "text": "龙虎榜" },
+      { "pagePath": "pages/mine/mine", "text": "我的" }
+    ]
+  }
+}

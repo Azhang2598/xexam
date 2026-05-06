@@ -1,0 +1,116 @@
+@import "../../app.wxss";
+
+.brand-card {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  margin-bottom: 24rpx;
+  padding: 24rpx;
+  border-radius: 12rpx;
+  background: #fff;
+  border: 1rpx solid #dce8f1;
+  position: relative;
+}
+
+.brand-logo {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 12rpx;
+  flex: 0 0 auto;
+}
+
+.notice-dot {
+  position: absolute;
+  right: 24rpx;
+  top: 24rpx;
+  min-width: 34rpx;
+  height: 34rpx;
+  padding: 0 8rpx;
+  border-radius: 999rpx;
+  background: #f06543;
+  color: #fff;
+  font-size: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quick-card {
+  padding: 22rpx;
+  text-align: center;
+  background: #f5faff;
+  font-weight: 700;
+}
+
+.podium-mini {
+  text-align: center;
+}
+
+.podium-name {
+  margin: 10rpx 0 12rpx;
+  font-weight: 800;
+}
+
+.mini-step {
+  border-radius: 12rpx 12rpx 4rpx 4rpx;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  font-weight: 900;
+}
+
+.mini-step.first {
+  height: 124rpx;
+  background: linear-gradient(180deg, #ffe37d, #f0a900);
+}
+
+.mini-step.second {
+  height: 90rpx;
+  background: linear-gradient(180deg, #b8dcf3, #6ea8d4);
+}
+
+.mini-step.third {
+  height: 76rpx;
+  background: linear-gradient(180deg, #f0b27e, #d47846);
+}
+
+.bronze {
+  background: #ffe0ce;
+  color: #c86f3e;
+}
+
+.float-upload {
+  position: fixed;
+  right: 28rpx;
+  bottom: 122rpx;
+  min-height: 88rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  background: #15b989;
+  color: #fff;
+  font-weight: 800;
+  box-shadow: 0 12rpx 30rpx rgba(21, 185, 137, .28);
+}
+
+.admin-entry {
+  margin-bottom: 24rpx;
+}
+
+.admin-mini {
+  min-height: 104rpx;
+  padding: 18rpx;
+  border-radius: 12rpx;
+  background: #f5faff;
+  color: #075f95;
+  font-weight: 800;
+  text-align: center;
+}
+
+.admin-mini text {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 34rpx;
+  color: #1477d4;
+}
